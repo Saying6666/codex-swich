@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Provider 切换"
+  short_description: "配置 CPA、实验室、官方 Codex profiles 和交互式 provider 菜单。"
+  default_prompt: "配置 codex-swich 交互菜单，以及 CPA/实验室/官方 provider 的 Codex CLI profiles；除非用户明确要求，否则用 codex --profile 验证，不修改全局默认配置。"
